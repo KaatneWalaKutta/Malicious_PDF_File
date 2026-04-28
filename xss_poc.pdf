@@ -1,0 +1,133 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+/OpenAction 9 0 R
+/Names 12 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+/AA <<
+/O 13 0 R
+>>
+>>
+endobj
+5 0 obj
+<<
+/Filter /FlateDecode
+/Length 569
+>>
+stream
+xúÖîQoõ0Öﬂ˚+Œ[”iaÅ–$›[÷•U™©´õ6≠{p¿iºŸ&iˆÎwmáäjEKÁª˜‹{cDˇÿüã-!«ª´qÇ|ç8çR‰ü∞»O¸zÇƒØ'ìÁıhÊ?’Óç¯(6M0u
+[≤≈Â◊/À¸ÚEñ/oØ1ƒ˜,√ù∫ƒN0‹}º:C˛˘õg¡cGIIé0ìi¿‰aúË¬Pk•÷C:
+%^[¨ïÜÂ∆
+˘ÄÃ*ÕKÖã`-*é¶Æ+£ó°t1Ááy˝Y:Ú!,-gôê|ª‚eIî∂cY°≈`7Ãb/™
+¸âçÂ`◊ˆ~p±¶«ºü§¡Í∫≥BIh.KÆ(3J∑‡∆pC"≠ílÿ≥C†nîT⁄ÙÀèf^ﬁ}ÿ	òd˙]9øHz]9üz«ﬂxA~
+®®r‰}ø⁄$¯ƒ>◊\Œ=üÊ&Én»’˝ÜÀ∂»ä^‡eøXö≈íÛ9ÓÛ≤NèU¬Ü|'˘ö=¿hoútøp2;
+èIXJeC9X'X∫VB>¢†b=ˆ+≈˝Ó•¡ΩÂ’¿pj˙+ı√ÆïO©âád»ê∆ÈÙ≠k!tZ§óúŒÇ”d„Æ©$◊lE3`ÃÀ—pVˇo2“I⁄üEº∫ÊéaIŸÕ!kÏFiÒán]≠∂„©duË‚Fà∆˛⁄j¬¸ªçËµ™ã>n??/]∞·⁄'Ë ‰d[µ·äô6_ﬂßø:`ú¸öa€
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Type /Action
+/S /JavaScript
+/JS (app\056alert\050\047XSS\055PDF\055PoC\047\051\073)
+>>
+endobj
+10 0 obj
+<<
+/S /JavaScript
+/JS (app\056alert\050\047XSS\055PDF\055PoC\055Names\047\051\073)
+>>
+endobj
+11 0 obj
+<<
+/Names [ (EmbeddedJS) 10 0 R ]
+>>
+endobj
+12 0 obj
+<<
+/JavaScript 11 0 R
+>>
+endobj
+13 0 obj
+<<
+/S /JavaScript
+/JS (app\056alert\050\047XSS\055PDF\055PoC\055PageOpen\047\051\073)
+>>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000113 00000 n 
+0000000194 00000 n 
+0000000403 00000 n 
+0000001044 00000 n 
+0000001085 00000 n 
+0000001192 00000 n 
+0000001304 00000 n 
+0000001410 00000 n 
+0000001512 00000 n 
+0000001565 00000 n 
+0000001606 00000 n 
+trailer
+<<
+/Size 14
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+1711
+%%EOF
